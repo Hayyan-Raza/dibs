@@ -42,6 +42,9 @@ export default function Feed() {
         <PostCard
           key={post.id}
           authorName={post.authorName}
+          group={post.group}
+          date={post.date}
+          location={post.location}
           authorAvatar={post.authorAvatar}
           subtitle={post.subtitle}
           caption={post.caption}
