@@ -1,26 +1,49 @@
-import { useState } from "react";
-import Searchbar from "./Searchbar"
-import Logo from "./Logo"
+import Searchbar from "./Searchbar";
+import Logo from "./Logo";
+import sampleImg from "../assets/sample.png";
+import { House, Bell, MessageSquare } from "lucide-react";
 
-export default function (){
+export default function Navbar() {
+  return (
+    <nav className="bg-zinc-800 flex items-center justify-between px-6 py-4">
+      <div className="flex items-center gap-x-8">
+        <Logo />
+        <Searchbar />
+      </div>
+      <ul className="flex items-center gap-x-10">
+        <li>
+          <a href="#" aria-label="Home">
+            <House color="#CCFF00" size={20} />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="Notifications">
+            <Bell color="#CCFF00" size={20} />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="Messages">
+            <MessageSquare color="#CCFF00" size={20} />
+          </a>
+        </li>
+      </ul>
 
-    return(
+      <div className="flex items-center gap-x-6">
+        <button className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition">
+          Post +
+        </button>
 
-        <>
-            <nav className="bg-black"> 
-                <div>
-                   <Logo/>
-                </div>
-                <ul className="flex justify-center align-middle items-center">
-                    <li> 
-                        <Searchbar/>
-                    </li>
-                </ul>
-            </nav>
-        </>
-
-    )
-
-
-
+        <a
+          href="#"
+          className="rounded-full overflow-hidden w-10 h-10 block shrink-0"
+        >
+          <img
+            src={sampleImg}
+            alt="User profile"
+            className="h-full w-full object-cover"
+          />
+        </a>
+      </div>
+    </nav>
+  );
 }
