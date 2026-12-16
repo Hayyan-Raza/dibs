@@ -12,8 +12,8 @@ export default function Navbar() {
       </div>
       <ul className="flex items-center gap-x-10">
         <li>
-          <a href="#" aria-label="Home">
-            <House color="#CCFF00" size={20} />
+          <a href="#" aria-label="Home" >
+            <House color="#CCFF00" size={20} className="border border-b-amber-700 "/>
           </a>
         </li>
         <li>
