@@ -3,7 +3,7 @@ import Logo from "./Logo";
 import sampleImg from "../assets/sample.png";
 import { House, Bell, MessageSquare } from "lucide-react";
 
-export default function Navbar() {
+export default function Navbar({ onOpenModal }) {
   return (
     <nav className="bg-zinc-800 flex items-center justify-between px-6 py-4">
       <div className="flex items-center gap-x-8">
@@ -12,8 +12,8 @@ export default function Navbar() {
       </div>
       <ul className="flex items-center gap-x-10">
         <li>
-          <a href="#" aria-label="Home" >
-            <House color="#CCFF00" size={20} className="border border-b-amber-700 "/>
+          <a href="#" aria-label="Home">
+            <House color="#CCFF00" size={20} className="border border-b-amber-700 " />
           </a>
         </li>
         <li>
@@ -29,7 +29,10 @@ export default function Navbar() {
       </ul>
 
       <div className="flex items-center gap-x-6">
-        <button className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition">
+        <button
+          onClick={onOpenModal}
+          className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition"
+        >
           Post +
         </button>
 

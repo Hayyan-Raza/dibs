@@ -1,19 +1,18 @@
-import { useState } from 'react'
-import Navbar from './Components/Navbar'
-import Feed from './Components/Feed'
-import CreatePostModal from './Components/CreatePostModal'
-
+import Navbar from './Components/Navbar';
+import Feed from './Components/Feed';
+import CreatePostModal from './Components/CreatePostModal';
+import { useModal } from './hooks/useModal';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const { isOpen, openModal, closeModal } = useModal();
 
   return (
     <>
-      <Navbar/>
-      <Feed/>
-      {/* <CreatePostModal/> */}
+      <Navbar onOpenModal={openModal} />
+      <Feed />
+      {isOpen && <CreatePostModal onClose={closeModal} />}
     </>
-  )
+  );
 }
 
-export default App
+export default App;
