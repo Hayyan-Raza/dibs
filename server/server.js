@@ -16,7 +16,7 @@ async function connectDB() {
 }
 
 const server = http.createServer(async (req, res) => {
-  // Allow React frontend to connect (CORS)
+  // Allow React frontend to connect 
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
@@ -27,7 +27,7 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
-  // YOUR TASK: Create a Post (POST /api/posts)
+  // Create a Post (POST /api/posts)
   if (req.url === '/api/posts' && req.method === 'POST') {
     let body = '';
 
