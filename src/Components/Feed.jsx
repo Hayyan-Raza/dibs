@@ -37,6 +37,13 @@ export default function Feed() {
   
   
     return (
+          <section id="feed" className="max-w-6xl mx-auto px-6 py-16">
+
+      <h2 className="text-3xl font-bold mb-8">
+        Explore Community Reviews
+      </h2>
+
+
     <div className="flex flex-col items-center gap-y-6 py-8 bg-gray-100 min-h-screen">
       {postsData.map((post) => (
         <PostCard
@@ -55,5 +62,6 @@ export default function Feed() {
         />
       ))}
     </div>
+    </section>
   );
 }
