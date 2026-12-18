@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import Navbar from './Components/Navbar'
 import Feed from './Components/Feed'
-import CreatePostModal from './Components/CreatePostModal'
 
 
 function App() {
