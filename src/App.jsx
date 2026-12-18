@@ -1,16 +1,12 @@
 import { useState } from 'react'
-import Navbar from './Components/Navbar'
-import Feed from './Components/Feed'
-
+import LandingPage from './Components/LandingPage';
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <Navbar/>
-      <Feed/>
-      {/* <CreatePostModal/> */}
+     <LandingPage />
     </>
   )
 }
