@@ -1,5 +1,4 @@
-import Navbar from './Components/Navbar';
-import Feed from './Components/Feed';
+import { useEffect } from 'react';
 import LandingPage from './Components/LandingPage';
 import CreatePostModal from './Components/CreatePostModal';
 import { useModal } from './hooks/useModal';
@@ -7,11 +6,14 @@ import { useModal } from './hooks/useModal';
 function App() {
   const { isOpen, openModal, closeModal } = useModal();
 
+  useEffect(() => {
+    window.addEventListener('open-create-post-modal', openModal);
+    return () => window.removeEventListener('open-create-post-modal', openModal);
+  }, [openModal]);
+
   return (
     <>
-      <Navbar onOpenModal={openModal} />
       <LandingPage />
-      <Feed />
       {isOpen && <CreatePostModal onClose={closeModal} />}
     </>
   );

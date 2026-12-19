@@ -3,7 +3,7 @@ import Logo from "./Logo";
 import sampleImg from "../assets/sample.png";
 import { House, Bell, MessageSquare } from "lucide-react";
 
-export default function Navbar({ onOpenModal }) {
+export default function Navbar() {
   return (
     <nav className="bg-zinc-800 flex items-center justify-between px-6 py-4">
       <div className="flex items-center gap-x-8">
@@ -30,7 +30,7 @@ export default function Navbar({ onOpenModal }) {
 
       <div className="flex items-center gap-x-6">
         <button
-          onClick={onOpenModal}
+          onClick={() => window.dispatchEvent(new Event("open-create-post-modal"))}
           className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition"
         >
           Post +
