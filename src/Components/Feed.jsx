@@ -1,6 +1,7 @@
 import sampleImg from '../assets/sample.png'
 import testImg from '../assets/test.png'
 import PostCard from './PostCard'
+import CreatePostModal from './CreatePostModal';
 
 export default function Feed() {
   
@@ -62,6 +63,9 @@ export default function Feed() {
         />
       ))}
     </div>
+
+          
+
     </section>
   );
 }

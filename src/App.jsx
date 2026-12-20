@@ -1,12 +1,14 @@
 import { useState } from 'react'
-import LandingPage from './Components/LandingPage';
+import Dashboard from './Pages/Dashboard';
+import { useModal } from './hooks/useModal';
+
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-     <LandingPage />
+     <Dashboard />
     </>
   )
 }
