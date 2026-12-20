@@ -1,16 +1,22 @@
-import { useState } from 'react'
-import Dashboard from './Pages/Dashboard';
+import { useEffect } from 'react';
+import LandingPage from './Components/LandingPage';
+import CreatePostModal from './Components/CreatePostModal';
 import { useModal } from './hooks/useModal';
 
-
 function App() {
-  const [count, setCount] = useState(0)
+  const { isOpen, openModal, closeModal } = useModal();
+
+  useEffect(() => {
+    window.addEventListener('open-create-post-modal', openModal);
+    return () => window.removeEventListener('open-create-post-modal', openModal);
+  }, [openModal]);
 
   return (
     <>
-     <Dashboard />
+      <LandingPage />
+      {isOpen && <CreatePostModal onClose={closeModal} />}
     </>
-  )
+  );
 }
 
-export default App
+export default App;

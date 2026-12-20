@@ -12,8 +12,8 @@ export default function Navbar({ onOpenModal }) {
       </div>
       <ul className="flex items-center gap-x-10">
         <li>
-          <a href="#" aria-label="Home" >
-            <House color="#CCFF00" size={20} />
+          <a href="#" aria-label="Home">
+            <House color="#CCFF00" size={20} className="border border-b-amber-700 " />
           </a>
         </li>
         <li>
@@ -30,7 +30,7 @@ export default function Navbar({ onOpenModal }) {
 
       <div className="flex items-center gap-x-6">
         <button
-          onClick={onOpenModal}
+          onClick={() => window.dispatchEvent(new Event("open-create-post-modal"))}
           className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition"
         >
           Post +
