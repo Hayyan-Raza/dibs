@@ -2,6 +2,7 @@ import Searchbar from "./Searchbar";
 import Logo from "./Logo";
 import sampleImg from "../assets/sample.png";
 import { House, Bell, MessageSquare } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function Navbar({ onOpenModal, variant = "app" }) {
   const isLanding = variant === "landing";
@@ -56,10 +57,10 @@ export default function Navbar({ onOpenModal, variant = "app" }) {
       ) : (
         <div className="flex items-center gap-x-4">
           <button className="text-white font-medium px-4 py-2 cursor-pointer hover:opacity-80 transition">
-            Log in
+            <Link to="/login">Log In</Link>
           </button>
           <button className="bg-[#CCFF00] text-black font-medium px-4 py-2 rounded-full cursor-pointer hover:opacity-90 transition">
-            Sign up
+            <Link to="/signup">Sign Up</Link>
           </button>
         </div>
       )}

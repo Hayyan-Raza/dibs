@@ -19,21 +19,7 @@ export default function Feed() {
     likes: 12,
     dislikes: 1,
     comments: 4,
-  },
-  {
-    id: 2,
-    authorName: 'Sara Khan',
-    authorAvatar: sampleImg,
-    group: 'Voice of Customer',
-    date: 'Aug 23',
-    location : 'Pakistan',
-    subtitle: 'Product Designer · Aug 24 · Karachi',
-    caption: 'A text-only post without an image works too!',
-    postImage: null,
-    likes: 34,
-    dislikes: 0,
-    comments: 9,
-  },
+  }
 ];
   
   

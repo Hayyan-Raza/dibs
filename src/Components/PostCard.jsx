@@ -66,7 +66,7 @@ export default function PostCard({
       {/* for tags pills */}
       <div className='flex flex-wrap gap-2 px-4 pt-3'>
         {tags.map((tag,index) => (
-          <span key={index} className='bg-gray-400  px-2 rounded-4xl text-sm font-semibold'>
+          <span key={index} className='bg-gray-200  px-2 rounded-4xl text-sm font-semibold'>
             #{tag}
           </span>
         ))}
