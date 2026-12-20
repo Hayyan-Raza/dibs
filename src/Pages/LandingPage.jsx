@@ -1,4 +1,6 @@
 import Features from "../Components/Features";
+import Navbar from "../Components/Navbar";
+import Footer from "../Components/Footer";
 
 function LandingPage() {
   return (
@@ -12,16 +14,17 @@ function LandingPage() {
     >
 
       <main>
+        <Navbar variant="landing"/>
         <section className="max-w-7xl mx-auto px-6 pt-28 pb-12 grid md:grid-cols-2 gap-18 items-center">
 
           <div>
-            <p className="text-gray-500">VOICE OF CUSTOMER COMMUNITY</p>
+            <p className="text-3xl text-gray-500 font-bold ">VOICE OF CUSTOMER COMMUNITY</p>
             <h1 className="text-5xl font-bold mt-6 leading-tight">
               Share Insights.<br />
               Discover Reviews.<br />
               Connect with Real Voices.
             </h1>
-            <p className="text-gray-600 mt-6">
+            <p className="text-xl text-gray-600 mt-6">
               Share product experiences, discover honest reviews and connect
               with people who love technology.
             </p>
@@ -39,6 +42,7 @@ function LandingPage() {
         </section>
 
         <Features />
+        <Footer />
       </main>
     </div>
   );
