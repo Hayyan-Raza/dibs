@@ -1,15 +1,18 @@
-
-import Navbar from "../Components/Navbar";
 import Features from "../Components/Features";
-import Feed from "../Components/Feed";
 
 function LandingPage() {
   return (
-    <div className="bg-[#f6f7f9] min-h-screen">
-      <Navbar variant="landing"/>
+   <div 
+    className=" min-h-screen"
+    style={{
+      backgroundImage: "url('background_image.jpg')",
+      backgroundSize: "cover",
+      backgroundPosition: "center",
+    }}
+    >
 
       <main>
-        <section className="max-w-7xl mx-auto px-3  grid md:grid-cols-2 gap-5 items-center">
+        <section className="max-w-7xl mx-auto px-6 pt-28 pb-12 grid md:grid-cols-2 gap-18 items-center">
 
           <div>
             <p className="text-gray-500">VOICE OF CUSTOMER COMMUNITY</p>
@@ -32,7 +35,7 @@ function LandingPage() {
             </div>
           </div>
 
-          <Feed/>
+          <img src="landing_page.jpg" alt="Landing Page" className="w-full h-[750px] object-cover rounded-2xl shadow-lg"/> 
         </section>
 
         <Features />

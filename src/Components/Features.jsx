@@ -4,7 +4,7 @@ import { Users, Search, MessageCircle } from "lucide-react";
 function Features() {
   return (
     <section id="features" className="max-w-6xl mx-auto px-6 py-12">
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid md:grid-cols-3 gap-18">
 
         <div className="bg-white p-6 rounded-xl shadow-sm">
           <Users size={28} className="text-lime-600 mb-4" />
