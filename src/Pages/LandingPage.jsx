@@ -1,12 +1,12 @@
 
-import Navbar from "./Navbar";
-import Features from "./Features";
-import Feed from "./Feed";
+import Navbar from "../Components/Navbar";
+import Features from "../Components/Features";
+import Feed from "../Components/Feed";
 
 function LandingPage() {
   return (
     <div className="bg-[#f6f7f9] min-h-screen">
-      <Navbar />
+      <Navbar variant="landing"/>
 
       <main>
         <section className="max-w-7xl mx-auto px-3  grid md:grid-cols-2 gap-5 items-center">
