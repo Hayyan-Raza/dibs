@@ -1,20 +1,22 @@
-import { useEffect } from 'react';
-import LandingPage from './Components/LandingPage';
-import CreatePostModal from './Components/CreatePostModal';
-import { useModal } from './hooks/useModal';
+import { useState } from "react";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import Navbar from "./Components/Navbar";
+import Feed from "./Components/Feed";
+import Signup from "./pages/Signup";
+import Login from "./pages/Login";
 
 function App() {
-  const { isOpen, openModal, closeModal } = useModal();
-
-  useEffect(() => {
-    window.addEventListener('open-create-post-modal', openModal);
-    return () => window.removeEventListener('open-create-post-modal', openModal);
-  }, [openModal]);
-
   return (
     <>
-      <LandingPage />
-      {isOpen && <CreatePostModal onClose={closeModal} />}
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Navigate to="/signup" replace />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+      </BrowserRouter>
+      <Navbar />
+      <Feed />
     </>
   );
 }
