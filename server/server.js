@@ -5,7 +5,7 @@ import { MongoClient } from "mongodb";
 
 const app = express();
 const port = process.env.PORT;
-const mongoUrl = process.env.MONGO_URL;
+const mongoUrl = process.env.MONGODB_URL;
 const dbName = process.env.DB_NAME;
 
 app.use(cors());
@@ -18,7 +18,7 @@ async function connectDB() {
   await client.connect();
   const db = client.db(dbName);
   postsCollection = db.collection("posts");
-  console.log(`Connected to local MongoDB (${dbName})`);
+  console.log(`Connected to MongoDB (${dbName})`);
 }
 
 app.get("/", function (req, res) {
